@@ -1,0 +1,24 @@
+- slug: project-one
+  title: Project One
+  year: 2026
+  disciplines: Identity, Print
+- slug: project-two
+  title: Project Two
+  year: 2025
+  disciplines: Web, Motion
+- slug: project-three
+  title: Project Three
+  year: 2025
+  disciplines: Editorial
+- slug: project-four
+  title: Project Four
+  year: 2024
+  disciplines: Packaging
+- slug: project-five
+  title: Project Five
+  year: 2024
+  disciplines: Poster
+- slug: project-six
+  title: Project Six
+  year: 2023
+  disciplines: Illustration
