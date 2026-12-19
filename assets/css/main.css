@@ -250,3 +250,158 @@ body {
   .sidebar { display: none; }
   .folders { grid-template-columns: repeat(2, 1fr); }
 }
+/* ---------- Project popup ---------- */
+.popup {
+  width: min(700px, calc(100vw - 2rem));
+  height: min(440px, calc(100dvh - 2rem));
+  padding: 0;
+  background: #1e1e1e;
+  color: #eee;
+  border: 1px solid #666;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.popup[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.popup::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.controls button {
+  width: 46px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.controls button:hover,
+.controls button:focus-visible {
+  background: #c42b1c;
+  outline: none;
+}
+
+.popup-body {
+  flex: 1;
+  overflow: auto;
+  padding: 20px;
+}
+
+.project {
+  display: flex;
+  gap: 20px;
+}
+
+.gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 380px;
+  flex-shrink: 0;
+}
+
+.gallery-main {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  background: #2a2a2a;
+  border-radius: 3px;
+}
+
+.gallery-main.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-size: 12px;
+}
+
+.gallery-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.thumb {
+  width: 85px;
+  height: 58px;
+  padding: 0;
+  border: 1px solid transparent;
+  background: none;
+  cursor: pointer;
+}
+
+.thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.thumb:hover,
+.thumb:focus-visible {
+  border-color: #f0442a;
+  outline: none;
+}
+
+.thumb[aria-current="true"] {
+  border-color: #eee;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.info h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.info p {
+  margin: 0;
+  color: #aaa;
+  line-height: 1.5;
+}
+
+.next-project {
+  height: 44px;
+  margin-top: auto;
+  background: transparent;
+  color: #eee;
+  border: 1px solid #eee;
+  font: inherit;
+  cursor: pointer;
+}
+
+.next-project:hover,
+.next-project:focus-visible {
+  background: #eee;
+  color: #111;
+}
+
+@media (max-width: 700px) {
+  .project { flex-direction: column; }
+  .gallery { width: 100%; }
+  .gallery-main { height: 200px; }
+}
