@@ -2,6 +2,6 @@
 title: Samael Ceccotti
 description: Designer, Artist, Researcher
 url: "https://samael-ctti.github.io"
-baseurl: "samaelctti.github.io"
+baseurl: ""
 exclude: [README.md, Gemfile, Gemfile.lock]
 ---
