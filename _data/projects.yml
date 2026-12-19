@@ -1,7 +1,19 @@
 - slug: project-one
-  title: Project One
-  year: 2026
-  disciplines: Identity, Print
+  title: All Rots
+  year: 2025
+  disciplines: In-situ Installation
+  credits: "Photo: Samael Ceccotti"
+  description: |-
+    Raw sheep wool, net, rusted steel spikes, rope
+
+    A safety net or a waiting trap, a piece of comfort held by threatening spikes.
+  images:
+    - file: 1.jpg
+      alt: "A three quarter view of the installation in a white cube exhibition setting."
+    - file: 2.jpg
+      alt: "A bottom view of the sheep wool held by a net."
+      - file: 3.jpg
+      alt: "Wool details, close-ip picture."
 - slug: project-two
   title: Project Two
   year: 2025
