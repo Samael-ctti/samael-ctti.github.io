@@ -1,1 +1,14 @@
-
+---
+layout: window
+title: Work
+address: "Work › Projects"
+count_data: projects
+---
+<div class="folders">
+  {% for project in site.data.projects %}
+    <a class="folder" href="#{{ project.slug }}" data-project="{{ project.slug }}">
+      <span class="folder-icon" aria-hidden="true"></span>
+      <span class="folder-name">{{ project.title }}</span>
+    </a>
+  {% endfor %}
+</div>
